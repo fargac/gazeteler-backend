@@ -16,7 +16,7 @@ APP_GENERAL_CONFIG = {
     "mansetProvider": "haber7.com",
     "imageProxyUrl": "https://wsrv.nl/",
     "imageProxyEnabled": True,  # CDN çökerse bunu False yap, uygulama orjinal resimleri çekmeye başlasın!
-    "onboarding_default_sources": ["ensonhaber", "haberler"]
+    "onboarding_default_sources": ["ensonhaber", "hurriyet"]
 }
 
 PIYASA_CONFIG = {
