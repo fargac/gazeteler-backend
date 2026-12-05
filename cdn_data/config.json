@@ -2222,8 +2222,8 @@
         "imageProxyEnabled": true,
         "onboarding_default_sources": [
             "ensonhaber",
-            "haberler"
+            "hurriyet"
         ],
-        "config_version": "1795888897"
+        "config_version": "1796466781"
     }
 }
