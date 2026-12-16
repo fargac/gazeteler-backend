@@ -38,9 +38,9 @@ PIYASA_CONFIG = {
 }
 
 ADS_CONFIG = {
-    "interstitial_frequency": 8,     # Kaç tıklamada bir geçiş reklamı çıkacak
-    "interstitial_cooldown": 240,    # İki tam ekran reklam arası minimum saniye (4 dk)
-    "app_open_cooldown": 240,        # Açılış reklamı arası minimum dakika (4 saat)
+    "interstitial_frequency": 5,     # Kaç tıklamada bir geçiş reklamı çıkacak
+    "interstitial_cooldown": 150,    # İki tam ekran reklam arası minimum saniye (4 dk)
+    "app_open_cooldown": 60,        # Açılış reklamı arası minimum dakika (4 saat)
     "native_ad_interval": 8          # Akışta kaç haberde bir reklam çıkacak
 }
 
