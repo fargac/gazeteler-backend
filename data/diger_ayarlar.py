@@ -12,7 +12,7 @@ APP_GENERAL_CONFIG = {
     # 🔥 YENİ: Dinamik Paylaşım Ayarları eklendi
     "shareText": "📱 Uygulamayı İndir:",
     "shareUrlAndroid": "https://play.google.com/store/apps/details?id=com.denizbatu.gazeteler.activity",
-    "shareUrlIos": "",
+    "shareUrlIos": "https://apps.apple.com/app/id6762355653",
     "mansetProvider": "haber7.com",
     "imageProxyUrl": "https://wsrv.nl/",
     "imageProxyEnabled": True,  # CDN çökerse bunu False yap, uygulama orjinal resimleri çekmeye başlasın!
