@@ -320,5 +320,19 @@ NEWS_SOURCES = [
             "dateTag": RULE_DATE_PUBDATE,
             "dateFormat": DATE_FORMAT_STD
         }
+    },
+    {
+        "id": "halktv",
+        "name": "Halk TV",
+        "rss": "https://halktv.com.tr/export/rss",
+        "maxItems": 15,
+        "excludeCategories": [CAT_RESMI, CAT_ADV, "Magazin", "Otomotiv"],
+        "rules": {
+            "item": RULE_ITEM_RSS,
+            "title": RULE_TITLE_STD,
+            "link": RULE_LINK_STD,
+            "dateTag": RULE_DATE_PUBDATE,
+            "dateFormat": DATE_FORMAT_STD
+        }
     }
 ]
