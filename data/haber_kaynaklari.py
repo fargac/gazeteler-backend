@@ -9,6 +9,7 @@ RULE_LINK_STD = "link"
 
 RULE_IMAGE_ENCLOSURE = "enclosure"
 RULE_IMAGE_MEDIA = "media:content"
+RULE_IMAGE_THUMBNAIL = "media:thumbnail"
 
 RULE_DATE_PUBDATE = "pubDate"
 RULE_DATE_PUBLISHED = "published"
@@ -16,6 +17,7 @@ RULE_DATE_PUBLISHED = "published"
 # Tarih Formatı Sabitleri
 DATE_FORMAT_STD = "ddd, DD MMM YYYY HH:mm:ss ZZ"
 DATE_FORMAT_GMT = "ddd, DD MMM YYYY HH:mm:ss [GMT]"
+DATE_FORMAT_ISO = "YYYY-MM-DDTHH:mm:ssZ"
 
 # ✨ SonarQube S1192 Çözümü: Tekrar eden kategoriler sabitlere alındı
 CAT_RESMI = "Resmi İlanlar"
@@ -47,7 +49,7 @@ NEWS_SOURCES = [
             "item": RULE_ITEM_RSS,
             "title": RULE_TITLE_STD,
             "link": RULE_LINK_STD,
-            "image": "image", 
+            "image": "image",
             "dateTag": RULE_DATE_PUBDATE,
             "dateFormat": DATE_FORMAT_GMT
         }
@@ -153,7 +155,7 @@ NEWS_SOURCES = [
             "title": RULE_TITLE_STD,
             "link": "atom:link",
             "dateTag": RULE_DATE_PUBDATE,
-            "dateFormat": "ddd, DD MMM YYYY HH:mm:ss  Z" 
+            "dateFormat": "ddd, DD MMM YYYY HH:mm:ss  Z"
         }
     },
     {
@@ -196,9 +198,9 @@ NEWS_SOURCES = [
             "item": RULE_ITEM_RSS,
             "title": RULE_TITLE_STD,
             "link": RULE_LINK_STD,
-            "image": "img640x360", 
+            "image": "img640x360",
             "dateTag": RULE_DATE_PUBDATE,
-            "dateFormat": "ddd, DD MMM YY HH:mm:ss ZZ" 
+            "dateFormat": "ddd, DD MMM YY HH:mm:ss ZZ"
         }
     },
     {
@@ -212,8 +214,8 @@ NEWS_SOURCES = [
             "title": RULE_TITLE_STD,
             "link": RULE_LINK_STD,
             "image": RULE_IMAGE_ENCLOSURE,
-            "dateTag": RULE_DATE_PUBLISHED, 
-            "dateFormat": "YYYY-MM-DDTHH:mm:ssZ" 
+            "dateTag": RULE_DATE_PUBLISHED,
+            "dateFormat": DATE_FORMAT_ISO
         }
     },
     {
@@ -244,6 +246,64 @@ NEWS_SOURCES = [
             "image": RULE_IMAGE_ENCLOSURE,
             "dateTag": RULE_DATE_PUBDATE,
             "dateFormat": DATE_FORMAT_STD
+        }
+    },
+    {
+        "id": "ntv",
+        "name": "NTV",
+        "rss": "https://www.ntv.com.tr/son-dakika.rss",
+        "maxItems": 15,
+        "excludeCategories": [CAT_RESMI, CAT_ADV],
+        "rules": {
+            "item": RULE_ITEM_ATOM,
+            "title": RULE_TITLE_STD,
+            "link": RULE_LINK_STD,
+            "image": RULE_IMAGE_ENCLOSURE,
+            "dateTag": RULE_DATE_PUBLISHED,
+            "dateFormat": DATE_FORMAT_ISO
+        }
+    },
+    {
+        "id": "karar",
+        "name": "Karar",
+        "rss": "https://www.karar.com/rss",
+        "maxItems": 15,
+        "excludeCategories": [CAT_RESMI, CAT_ADV],
+        "rules": {
+            "item": RULE_ITEM_RSS,
+            "title": RULE_TITLE_STD,
+            "link": RULE_LINK_STD,
+            "dateTag": RULE_DATE_PUBDATE,
+            "dateFormat": DATE_FORMAT_STD
+        }
+    },
+    {
+        "id": "diken",
+        "name": "Diken",
+        "rss": "https://www.diken.com.tr/feed/",
+        "maxItems": 15,
+        "excludeCategories": [CAT_RESMI, CAT_ADV],
+        "rules": {
+            "item": RULE_ITEM_RSS,
+            "title": RULE_TITLE_STD,
+            "link": RULE_LINK_STD,
+            "dateTag": RULE_DATE_PUBDATE,
+            "dateFormat": DATE_FORMAT_STD
+        }
+    },
+    {
+        "id": "bbcturkce",
+        "name": "BBC Türkçe",
+        "rss": "https://feeds.bbci.co.uk/turkce/rss.xml",
+        "maxItems": 15,
+        "excludeCategories": [CAT_RESMI, CAT_ADV],
+        "rules": {
+            "item": RULE_ITEM_RSS,
+            "title": RULE_TITLE_STD,
+            "link": RULE_LINK_STD,
+            "image": RULE_IMAGE_THUMBNAIL,
+            "dateTag": RULE_DATE_PUBDATE,
+            "dateFormat": DATE_FORMAT_GMT
         }
     }
 ]
