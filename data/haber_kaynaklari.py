@@ -305,5 +305,20 @@ NEWS_SOURCES = [
             "dateTag": RULE_DATE_PUBDATE,
             "dateFormat": DATE_FORMAT_GMT
         }
+    },
+    {
+        "id": "cumhuriyet",
+        "name": "Cumhuriyet",
+        "rss": "https://www.cumhuriyet.com.tr/rss",
+        "maxItems": 15,
+        "excludeCategories": [CAT_RESMI, CAT_ADV, "Astroloji", "Gurme", "TV Rehberi", "Magazin"],
+        "rules": {
+            "item": RULE_ITEM_RSS,
+            "title": RULE_TITLE_STD,
+            "link": RULE_LINK_STD,
+            "image": RULE_IMAGE_ENCLOSURE,
+            "dateTag": RULE_DATE_PUBDATE,
+            "dateFormat": DATE_FORMAT_STD
+        }
     }
 ]
