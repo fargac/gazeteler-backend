@@ -334,5 +334,19 @@ NEWS_SOURCES = [
             "dateTag": RULE_DATE_PUBDATE,
             "dateFormat": DATE_FORMAT_STD
         }
-    }
+    },
+    {
+        "id": "nefes",
+        "name": "Nefes",
+        "rss": "https://www.nefes.com.tr/export/rss",
+        "maxItems": 15,
+        "excludeCategories": [CAT_RESMI, CAT_ADV],
+        "rules": {
+            "item": RULE_ITEM_RSS,
+            "title": RULE_TITLE_STD,
+            "link": RULE_LINK_STD,
+            "dateTag": RULE_DATE_PUBDATE,
+            "dateFormat": DATE_FORMAT_STD
+        }
+    },
 ]
