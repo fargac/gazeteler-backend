@@ -251,7 +251,7 @@ NEWS_SOURCES = [
     {
         "id": "ntv",
         "name": "NTV",
-        "rss": "https://www.ntv.com.tr/son-dakika.rss",
+        "rss": "https://www.ntv.com.tr/turkiye.rss",
         "maxItems": 15,
         "excludeCategories": [CAT_RESMI, CAT_ADV],
         "rules": {
