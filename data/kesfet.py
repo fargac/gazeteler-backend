@@ -109,7 +109,7 @@ KESFET_CONFIG = {
         {"id": "ahmet_hakan", "name": "Ahmet Hakan", "link": "https://m.hurriyet.com.tr/yazarlar/ahmet-hakan/"},
         {"id": "yilmaz_ozdil", "name": "Yılmaz Özdil", "link": "https://www.sozcu.com.tr/yilmaz-ozdil-a2158"},
         {"id": "abdulkadir_selvi", "name": "Abdülkadir Selvi", "link": "https://m.hurriyet.com.tr/yazarlar/abdulkadir-selvi/"},
-        {"id": "ismail_saymaz", "name": "İsmail Saymaz", "link": "https://halktv.com.tr/yazar/ismail-saymaz-33657"},
+        {"id": "ismail_saymaz", "name": "İsmail Saymaz", "link": "https://ismailsaymaz.com.tr"},
         {"id": "murat_bardakci", "name": "Murat Bardakçı", "link": "https://m.haberturk.com/htyazar/murat-bardakci"},
         {"id": "deniz_zeyrek", "name": "Deniz Zeyrek", "link": "https://www.nefes.com.tr/yazarlar/deniz-zeyrek"},
         {"id": "nedim_sener", "name": "Nedim Şener", "link": "https://www.hurriyet.com.tr/yazarlar/nedim-sener/"},
