@@ -16,7 +16,28 @@ APP_GENERAL_CONFIG = {
     "mansetProvider": "haber7.com",
     "imageProxyUrl": "https://wsrv.nl/",
     "imageProxyEnabled": True,  # CDN çökerse bunu False yap, uygulama orjinal resimleri çekmeye başlasın!
-    "onboarding_default_sources": ["ntv", "sozcu", "hurriyet"]
+    "radar_grouping_enabled": True,  # False: haber gruplama tüm kullanıcılarda kapanır
+    "onboarding_default_sources": ["ntv", "sozcu", "hurriyet"],
+    # 🔥 YENİ: Uzaktan yönetilen global RSS filtre kuralları (tüm kaynaklarda geçerli)
+    "rss_filters": {
+        "excludeUrlPatterns": [
+            "/resmi-ilanlar/",
+            "/advertorial/",
+            "/reklam/",
+            "/basin-bulteni/",
+            "/tanitim/",
+            "/ilan/",
+            "/sponsored/",
+            "/partner-icerik/",
+            "deprem-mi-oldu",
+            "afad-son-depremler"
+        ],
+        "excludeTitlePatterns": [
+            "deprem mi oldu",
+            "az önce deprem nerede oldu",
+            "son depremler listesi"
+        ]
+    }
 }
 
 PIYASA_CONFIG = {
